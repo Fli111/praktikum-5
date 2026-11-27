@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "625171262546",
+    "project_id": "praktikum-5-eaac3",
+    "storage_bucket": "praktikum-5-eaac3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625171262546:android:7ecb32abc19332a9c4438b",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsn9NHLUQW8d3coOacACM5cf5IRn9mm_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625171262546:android:5c224c35a2b4cc3bc4438b",
+        "android_client_info": {
+          "package_name": "com.example.praktikum_5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsn9NHLUQW8d3coOacACM5cf5IRn9mm_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
